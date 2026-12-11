@@ -1,5 +1,8 @@
 # PROMs in primary care public data
 
+The preprint of this manuscript is available on [medRxiv](https://doi.org/10.64898/2026.11.26.26368944).
+A poster illustrating the main results is available on [figshare](https://doi.org/10.6084/m9.figshare.35217523).
+
 ## Requirements
 
 - [R](https://www.r-project.org/)
