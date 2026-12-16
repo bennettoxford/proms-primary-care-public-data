@@ -370,6 +370,11 @@ We plotted the annual activity broken down by semantic tag including "observable
 Annual usage counts for the `r N_TOP_CODES_FIG` most frequently recorded activity codes were also plotted.
 All analysis code and clinical codelists are openly available at <https://github.com/bennettoxford/proms-primary-care-public-data>.
 
+### Patient and public involvement and engagement
+This study is part of the OpenSAFELY Talking Therapies programme, funded by the Wellcome Trust. 
+The grant also funds a patient and public involvement and engagement (PPIE) group at the Bennett Institute for Applied Data Science, University of Oxford. 
+We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets.
+
 ## Results
 
 ### Total PROMs code usage across the study period
@@ -945,7 +950,7 @@ Publicly available aggregate data can be used to describe these trends and infor
 **Supervision**: YB, MW, HJC, SB.
 **Project administration**: LO, MW.
 **Funding acquisition**: SB, MW, DMC, BG, BMK.
-
+ 
 ## Funding
 
 This project is funded by the Wellcome Trust (317455/Z/24/Z).
