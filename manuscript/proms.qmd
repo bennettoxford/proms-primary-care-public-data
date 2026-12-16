@@ -930,6 +930,10 @@ The published outcomes are broken down by therapy type and main mental health pr
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
 The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity at the start and end of treatment has changed over time and varies across services.
 
+The absence of a SNOMED CT code for the mini-SPIN means its use cannot be recorded in structured primary care data.
+Therefore, we cannot evaluate whether the NICE recommendation is followed or whether screening improves identification. 
+A SNOMED CT code for the mini-SPIN would make both possible.
+
 ### Conclusion
 
 Recording of PROMs in English general practice has shifted towards named score codes, particularly PHQ-9 and GAD-7.
