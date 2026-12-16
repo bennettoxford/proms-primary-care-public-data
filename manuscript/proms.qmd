@@ -287,7 +287,7 @@ They also show how publicly available data can inform future patient-level studi
 ## Introduction
 
 Anxiety disorders and depression are the most common mental health conditions in England.
-The nationally representative Adult Psychiatric Morbidity Survey found that the prevalence among adults aged 16-64 increased between 1993 and 2023/24 from 15.5% to 20.2% [@Morris2025].
+The nationally representative Adult Psychiatric Morbidity Survey found that the prevalence among adults aged 16-64 increased between 1993 and 2023/24 from 15.5% to 22.6% [@Morris2025].
 Recorded anxiety disorder diagnoses and symptoms in primary care have similarly increased [@Archer2022; @Slee2021].
 Primary care is the main point of contact for people with anxiety disorders and depression in England [@Morris2025].
 Psychological (talking) therapies are recommended for these conditions, with most such therapy in England provided by NHS Talking Therapies (NHS TT) for anxiety and depression, which treated over 674,000 adults in 2025-26 [@Clark2018a; @NHSEngland2026].
