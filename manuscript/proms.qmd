@@ -372,9 +372,8 @@ All analysis code and clinical codelists are openly available at <https://github
 
 ### Patient and public involvement and engagement
 
-This study is part of the OpenSAFELY Talking Therapies programme, funded by the Wellcome Trust. 
-The grant also funds a patient and public involvement and engagement (PPIE) group at the Bennett Institute for Applied Data Science, University of Oxford. 
-We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets.
+This study is part of the the Wellcome Trust-funded OpenSAFELY Talking Therapies programme, which includes a patient and public involvement and engagement (PPIE) group. 
+We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets to support their involvement in study design and interpretation of findings across the programme.
 
 ## Results
 
