@@ -923,21 +923,18 @@ Generic codes, such as "*Depression screening using questions*", do not identify
 
 ### Implications for research and practice
 
-<!-- these proms are present in gp records, yay! great for research. our study has shown that general practice now increasingly records the same measures used as outcomes in NHS TT, specifically phq-9 score and gad-7 score. this allows research in gp data only but also would allow symptom severity -->
-The increase in "*PHQ-9 score*" and "*GAD-7 score*" recording means that general practice now increasingly records the same measures used as outcomes in NHS TT.
+Our study has shown that general practice now increasingly records the same measures used as outcomes in NHS TT, specifically "*PHQ-9 score*" and "*GAD-7 score*".
 Patient-level linkage of primary care and NHS TT records would allow symptom severity to be analysed across both settings.
 The codelists developed in this study identify PROMs recording in primary care records and can be used for these analyses.
-<!-- shorten next paragraph.  -->
-NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024].
-These measures are recorded for 98% of patients who received treatment with a score recorded at the start and end of treatment.
-The published outcomes are broken down by therapy type and main mental health problem [@Clark2018a].
+
+NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024], with measures recorded for 98% of patients receiving treatment.
+The published outcomes based on scores at treatment start and end, broken down by therapy type and main mental health problem [@Clark2018a].
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
 The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity at the start and end of treatment has changed over time and varies across services.
 
-<!-- gap in research . our study have shown that -->
-The absence of a SNOMED CT code for the mini-SPIN means its use cannot be recorded in structured primary care data.
-Therefore, we cannot evaluate whether the NICE recommendation is followed or whether screening improves identification. 
-A SNOMED CT code for the mini-SPIN would make both possible.
+We also found no SNOMED CT code for the mini-SPIN, despite NICE recommendation, so its use cannot be identified in structured primary care data.
+This makes it difficult to evaluate adherence to the NICE recommendation.
+Introducing a SNOMED CT code could make this possible.
 
 ### Conclusion
 
