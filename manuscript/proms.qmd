@@ -371,6 +371,7 @@ Annual usage counts for the `r N_TOP_CODES_FIG` most frequently recorded activit
 All analysis code and clinical codelists are openly available at <https://github.com/bennettoxford/proms-primary-care-public-data>.
 
 ### Patient and public involvement and engagement
+
 This study is part of the OpenSAFELY Talking Therapies programme, funded by the Wellcome Trust. 
 The grant also funds a patient and public involvement and engagement (PPIE) group at the Bennett Institute for Applied Data Science, University of Oxford. 
 We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets.
@@ -890,7 +891,9 @@ In contrast, the brief PHQ-2 and GAD-2 have their own codes, and their recording
 However, these are primarily used for screening [@NationalInstituteForHealthAndCareExcellence2020; @Kroenke2003; @Kroenke2007], so their increase may not reflect more frequent outcome monitoring.
 
 Depression PROMs coding was consistently higher than anxiety disorder PROMs coding across the study period, despite anxiety disorders being at least as common in the community [@Morris2025].
-This potentially reflects the earlier financial incentives to use depression PROMs under QOF [@Kendrick2020; @Kendrick2009].
+In the Adult Psychiatric Morbidity Survey, many adults identified as having an anxiety disorder reported a professional diagnosis of depression [@Morris2025].
+These individuals may therefore be assess using depression PROMs rather than anxiety disorder PROMs.
+Higher recording of depression PROMs may also reflect the earlier financial incentives to use depression PROMs under QOF [@Kendrick2020; @Kendrick2009].
 The early decline of depression coding coincided with the removal of these incentives in 2013 [@Kendrick2020; @Kendrick2009].
 The frequent recording of PHQ-9 is consistent with patterns observed under QOF, where it accounted for most recorded depression severity assessments [@Kendrick2009].
 NICE guidance continued to recommend routine outcome monitoring [@NationalInstituteForHealthAndCareExcellence2022], which may partly explain why PHQ-9 continued to be recorded.
@@ -920,16 +923,18 @@ Generic codes, such as "*Depression screening using questions*", do not identify
 
 ### Implications for research and practice
 
+<!-- these proms are present in gp records, yay! great for research. our study has shown that general practice now increasingly records the same measures used as outcomes in NHS TT, specifically phq-9 score and gad-7 score. this allows research in gp data only but also would allow symptom severity -->
 The increase in "*PHQ-9 score*" and "*GAD-7 score*" recording means that general practice now increasingly records the same measures used as outcomes in NHS TT.
 Patient-level linkage of primary care and NHS TT records would allow symptom severity to be analysed across both settings.
 The codelists developed in this study identify PROMs recording in primary care records and can be used for these analyses.
-
+<!-- shorten next paragraph.  -->
 NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024].
 These measures are recorded for 98% of patients who received treatment with a score recorded at the start and end of treatment.
 The published outcomes are broken down by therapy type and main mental health problem [@Clark2018a].
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
 The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity at the start and end of treatment has changed over time and varies across services.
 
+<!-- gap in research . our study have shown that -->
 The absence of a SNOMED CT code for the mini-SPIN means its use cannot be recorded in structured primary care data.
 Therefore, we cannot evaluate whether the NICE recommendation is followed or whether screening improves identification. 
 A SNOMED CT code for the mini-SPIN would make both possible.
