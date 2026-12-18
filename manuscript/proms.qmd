@@ -372,8 +372,11 @@ All analysis code and clinical codelists are openly available at <https://github
 
 ### Patient and public involvement and engagement
 
-This study is part of the the Wellcome Trust-funded OpenSAFELY Talking Therapies programme, which includes a patient and public involvement and engagement (PPIE) group. 
-We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets to support their involvement in study design and interpretation of findings across the programme.
+This study is part of the [OpenSAFELY Talking Therapies](https://talkingtherapies.opensafely.org/) programme, funded by the Wellcome Trust, which will make the NHS Talking Therapies dataset accessible to researchers in OpenSAFELY.
+To ensure the patient voice is represented, we established a mental health specific patient and public involvement and engagement group, the Experience-led Public Involvement Committee (EPIC).
+The group brings together a range of backgrounds and lived experiences of mental health conditions and services.
+We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets.
+This will support them to guide the development of the programme's data infrastructure and the research it supports.
 
 ## Results
 
