@@ -930,9 +930,9 @@ Patient-level linkage of primary care and NHS TT records would allow symptom sev
 The codelists developed in this study identify PROMs recording in primary care records and can support these analyses.
 
 NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024], with measures recorded for 98% of patients receiving treatment.
-The published outcomes based on scores at treatment start and end, broken down by therapy type and main mental health problem [@Clark2018a].
+The published outcomes are based on scores at treatment start and end, broken down by therapy type and main mental health problem [@Clark2018a].
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
-The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity changes from treatment start and end of treatment and varies across services.
+The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity changes from treatment start to end and varies across services.
 
 However, our study also shows that not all recommended PROMs can be recorded in a structured form in primary care records.
 We found no SNOMED CT code for the mini-SPIN, despite NICE recommending it to identify possible cases of social anxiety [@NationalInstituteForHealthAndCareExcellence2013].
