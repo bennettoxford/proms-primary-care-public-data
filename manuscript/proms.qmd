@@ -372,8 +372,12 @@ All analysis code and clinical codelists are openly available at <https://github
 
 ### Patient and public involvement and engagement
 
-This study is part of the the Wellcome Trust-funded OpenSAFELY Talking Therapies programme, which includes a patient and public involvement and engagement (PPIE) group. 
-We will use this study to train group members in clinical coding, electronic health records, and publicly available mental health datasets to support their involvement in study design and interpretation of findings across the programme.
+This study is part of the [OpenSAFELY Talking Therapies](https://talkingtherapies.opensafely.org/) programme, funded by the Wellcome Trust, which will make the NHS Talking Therapies dataset accessible to researchers in OpenSAFELY.
+To ensure the patient voice is represented, we established a mental health specific patient and public involvement and engagement group, the Experience-led Public Involvement Committee (EPIC).
+The group brings together a range of backgrounds and lived experiences of mental health conditions. 
+They all have experience of using the NHS Talking Therapy services.
+We will use this study to increase the group members’ understanding of clinical coding, electronic health records, and publicly available mental health datasets. 
+This training, combined with their lived experiences, will support them to advise on and help guide the development of the programme’s data infrastructure and the research it supports.
 
 ## Results
 
@@ -890,9 +894,11 @@ In contrast, the brief PHQ-2 and GAD-2 have their own codes, and their recording
 However, these are primarily used for screening [@NationalInstituteForHealthAndCareExcellence2020; @Kroenke2003; @Kroenke2007], so their increase may not reflect more frequent outcome monitoring.
 
 Depression PROMs coding was consistently higher than anxiety disorder PROMs coding across the study period, despite anxiety disorders being at least as common in the community [@Morris2025].
-In the Adult Psychiatric Morbidity Survey, many adults identified as having an anxiety disorder reported a professional diagnosis of depression [@Morris2025].
-These individuals may therefore be assess using depression PROMs rather than anxiety disorder PROMs.
-Higher recording of depression PROMs may also reflect the earlier financial incentives to use depression PROMs under QOF [@Kendrick2020; @Kendrick2009].
+The Adult Psychiatric Morbidity Survey 2023/24 found that anxiety disorders may be less well recognised than depression, by both the public and professionals [@Morris2025].
+Adults identified with an anxiety disorder in the survey often reported having received a professional diagnosis of depression [@Morris2025].
+In general practice, these patients may therefore be assessed with depression PROMs rather than anxiety disorder PROMs.
+Higher depression PROMs coding may also partly reflect the earlier QOF financial incentives to record depression severity assessments [@Kendrick2020; @Kendrick2009].
+However, while depression coding declined after these incentives were removed in 2013, it remained higher than anxiety disorder coding, suggesting other factors also play a part.
 The early decline of depression coding coincided with the removal of these incentives in 2013 [@Kendrick2020; @Kendrick2009].
 The frequent recording of PHQ-9 is consistent with patterns observed under QOF, where it accounted for most recorded depression severity assessments [@Kendrick2009].
 NICE guidance continued to recommend routine outcome monitoring [@NationalInstituteForHealthAndCareExcellence2022], which may partly explain why PHQ-9 continued to be recorded.
