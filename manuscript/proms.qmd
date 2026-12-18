@@ -931,9 +931,9 @@ The published outcomes based on scores at treatment start and end, broken down b
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
 The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity at the start and end of treatment has changed over time and varies across services.
 
-We also found no SNOMED CT code for the mini-SPIN, despite NICE recommendation, so its use cannot be identified in structured primary care data.
-This makes it difficult to evaluate adherence to the NICE recommendation.
-Introducing a SNOMED CT code could make this possible.
+However, our study also shows that not all recommended PROMs can be recorded in a structured form in primary care records.
+We found no SNOMED CT code for the mini-SPIN, despite NICE recommending it to identify possible cases of social anxiety [@NationalInstituteForHealthAndCareExcellence2013].
+Introducing a SNOMED CT code would allow general practices to record mini-SPIN scores in a structured form and researchers to use them.
 
 ### Conclusion
 
