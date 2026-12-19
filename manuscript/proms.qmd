@@ -287,7 +287,7 @@ They also show how publicly available data can inform future patient-level studi
 ## Introduction
 
 Anxiety disorders and depression are the most common mental health conditions in England.
-The nationally representative Adult Psychiatric Morbidity Survey found that the prevalence among adults aged 16-64 increased between 1993 and 2023/24 from 15.5% to 20.2% [@Morris2025].
+The nationally representative Adult Psychiatric Morbidity Survey found that the prevalence among adults aged 16-64 increased between 1993 and 2023/24 from 15.5% to 22.6% [@Morris2025].
 Recorded anxiety disorder diagnoses and symptoms in primary care have similarly increased [@Archer2022; @Slee2021].
 Primary care is the main point of contact for people with anxiety disorders and depression in England [@Morris2025].
 Psychological (talking) therapies are recommended for these conditions, with most such therapy in England provided by NHS Talking Therapies (NHS TT) for anxiety and depression, which treated over 674,000 adults in 2025-26 [@Clark2018a; @NHSEngland2026].
@@ -297,7 +297,7 @@ Patient-reported outcome measures (PROMs) are self-completed questionnaires that
 They are used across primary, secondary, and community-based care [@Kendir2025].
 The National Institute for Health and Care Excellence (NICE) and the British Medical Association (BMA) recommend validated measures to assess severity and guide treatment decisions [@NationalInstituteForHealthAndCareExcellence2020; @NationalInstituteForHealthAndCareExcellence2022; @BritishMedicalAssociation2006].
 For depression, the Patient Health Questionnaire-9 [PHQ-9, @Kroenke2001], the Beck Depression Inventory [BDI-II, @Beck1996], and the depression subscale of the Hospital Anxiety and Depression Scale [HADS-D, @Zigmond1983] are recommended for symptom severity assessment.
-Brief screening questionnaires for depression include the Whooley screening [@Whooley1997] and the 2-item version of the PHQ [PHQ-2, @Kroenke2003].
+Brief screening questionnaires for depression include the Whooley screening [@Whooley1997] and the 2-item version of PHQ [PHQ-2, @Kroenke2003].
 Both these measures ask the same questions, but differ on response options (yes/no vs Likert scale).
 For anxiety disorders, the Generalised Anxiety Disorder 7-item scale [GAD-7, @Spitzer2006] is widely used for symptom severity, with the 2-item version [GAD-2, @Kroenke2007] used for screening [@NationalInstituteForHealthAndCareExcellence2020].
 How these recommendations translate into routine practice is less clear.
@@ -369,6 +369,15 @@ We identified the `r N_TOP_CODES_TAB` most frequently recorded codes for the act
 We plotted the annual activity broken down by semantic tag including "observable entity", "procedure", and all other tags.
 Annual usage counts for the `r N_TOP_CODES_FIG` most frequently recorded activity codes were also plotted.
 All analysis code and clinical codelists are openly available at <https://github.com/bennettoxford/proms-primary-care-public-data>.
+
+### Patient and public involvement and engagement
+
+This study is part of the [OpenSAFELY Talking Therapies](https://talkingtherapies.opensafely.org/) programme, funded by the Wellcome Trust, which will make the NHS TT dataset accessible to researchers in OpenSAFELY.
+To ensure the patient voice is represented, we established a mental health specific patient and public involvement and engagement group, the Experience-led Public Involvement Committee (EPIC).
+The group brings together a range of backgrounds and lived experiences of mental health conditions. 
+They all have experience of using the NHS Talking Therapy services.
+We will use this study to increase the group members’ understanding of clinical coding, electronic health records, and publicly available mental health datasets. 
+This training, combined with their lived experiences, will support them to advise on and help guide the development of the programme’s data infrastructure and the research it supports.
 
 ## Results
 
@@ -881,15 +890,17 @@ The high usage of generic depression screening codes is also consistent with rep
 Although NICE recommends anxiety disorder-specific measures for conditions such as social anxiety disorder [@NationalInstituteForHealthAndCareExcellence2013], these instruments were rarely recorded in general practice.
 NICE also recommends the 3-item mini-SPIN [@Connor2001] to identify possible cases of social anxiety [@NationalInstituteForHealthAndCareExcellence2013].
 We could not identify a SNOMED CT code for the mini-SPIN, so its use cannot be recorded in a structured form.
-In contrast, the brief PHQ-2 and GAD-2 have their own codes, and their recording increased alongside their longer versions.
-However, these are primarily used for screening [@NationalInstituteForHealthAndCareExcellence2020; @Kroenke2003; @Kroenke2007], so their increase may not reflect more frequent outcome monitoring.
 
 Depression PROMs coding was consistently higher than anxiety disorder PROMs coding across the study period, despite anxiety disorders being at least as common in the community [@Morris2025].
-This potentially reflects the earlier financial incentives to use depression PROMs under QOF [@Kendrick2020; @Kendrick2009].
+The Adult Psychiatric Morbidity Survey 2023/24 found that anxiety disorders may be less well recognised than depression, by both the public and professionals [@Morris2025].
+Adults identified with an anxiety disorder in the survey often reported having received a professional diagnosis of depression [@Morris2025].
+In general practice, these patients may therefore be assessed with depression PROMs rather than anxiety disorder PROMs.
+Higher depression PROMs coding may also partly reflect the earlier QOF financial incentives to record depression severity assessments [@Kendrick2020; @Kendrick2009].
+However, while depression coding declined after these incentives were removed in 2013, it remained higher than anxiety disorder coding, suggesting other factors also play a part.
 The early decline of depression coding coincided with the removal of these incentives in 2013 [@Kendrick2020; @Kendrick2009].
 The frequent recording of PHQ-9 is consistent with patterns observed under QOF, where it accounted for most recorded depression severity assessments [@Kendrick2009].
 NICE guidance continued to recommend routine outcome monitoring [@NationalInstituteForHealthAndCareExcellence2022], which may partly explain why PHQ-9 continued to be recorded.
-By `r year(END_DATE)`, PHQ-9 score recording had recovered to levels above those observed under QOF incentivisation.
+By `r year(END_DATE)`, PHQ-9 score recording had exceeded those observed under QOF incentivisation.
 Possible explanations include psychological services placing greater value on symptom scores for referred patients, or changes in how symptom questionnaires are used in primary care.
 For example, recorded remote consultations in English general practice more than tripled during the COVID-19 pandemic [@Aminu2025].
 Patient communication platforms enable patients to complete PROMs remotely, with scores written into the patient's EHR, including PHQ-9 and GAD-7 scores [@Davies2026].
@@ -915,15 +926,18 @@ Generic codes, such as "*Depression screening using questions*", do not identify
 
 ### Implications for research and practice
 
-The increase in "*PHQ-9 score*" and "*GAD-7 score*" recording means that general practice now increasingly records the same measures used as outcomes in NHS TT.
+Our study shows that general practice increasingly records the same measures used as outcomes in NHS TT, specifically "*PHQ-9 score*" and "*GAD-7 score*".
 Patient-level linkage of primary care and NHS TT records would allow symptom severity to be analysed across both settings.
-The codelists developed in this study identify PROMs recording in primary care records and can be used for these analyses.
+The codelists developed in this study identify PROMs recording in primary care records and can support these analyses.
 
-NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024].
-These measures are recorded for 98% of patients who received treatment with a score recorded at the start and end of treatment.
-The published outcomes are broken down by therapy type and main mental health problem [@Clark2018a].
+NHS England also publishes aggregated PROMs outcomes from NHS TT, where the PHQ-9, GAD-7, and Work and Social Adjustment Scale [WSAS, @Mundt2002] are collected as standard measures at every treatment session [@NationalCollaboratingCentreForMentalHealth2024], with measures recorded for 98% of patients receiving treatment.
+The published outcomes are based on scores at treatment start and end, broken down by therapy type and main mental health problem [@Clark2018a].
 In psychological therapy services there is good evidence that routine outcome monitoring improves patient outcomes [@Kendrick2020; @Delgadillo2021].
-The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity at the start and end of treatment has changed over time and varies across services.
+The *nhstt* R package [@Wiedemann2026] provides access to this data in an analysis-ready format and could be used to describe how symptom severity changes from treatment start to end and varies across services.
+
+However, our study also shows that not all recommended PROMs can be recorded in a structured form in primary care records.
+We found no SNOMED CT code for the mini-SPIN, despite NICE recommending it to identify possible cases of social anxiety [@NationalInstituteForHealthAndCareExcellence2013].
+Introducing a SNOMED CT code would allow general practices to record mini-SPIN scores in a structured form and researchers to use them.
 
 ### Conclusion
 
@@ -945,7 +959,7 @@ Publicly available aggregate data can be used to describe these trends and infor
 **Supervision**: YB, MW, HJC, SB.
 **Project administration**: LO, MW.
 **Funding acquisition**: SB, MW, DMC, BG, BMK.
-
+ 
 ## Funding
 
 This project is funded by the Wellcome Trust (317455/Z/24/Z).
