@@ -378,6 +378,7 @@ The group brings together a range of backgrounds and lived experiences of mental
 They all have experience of using the NHS Talking Therapy services.
 We will use this study to increase the group members’ understanding of clinical coding, electronic health records, and publicly available mental health datasets. 
 This training, combined with their lived experiences, will support them to advise on and help guide the development of the programme’s data infrastructure and the research it supports.
+
 ## Results
 
 ### Total PROMs code usage across the study period
